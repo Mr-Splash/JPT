@@ -1,0 +1,11 @@
+inteiro x;
+real y;
+booleano z;
+
+x = 10;
+y = 2.5;
+z = verdadeiro;
+
+escreva(x);
+escreva(y);
+escreva(z);

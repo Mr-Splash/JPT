@@ -1,0 +1,4 @@
+
+inteiro x;
+x = 2 + 3 * 5;
+escreva(x);

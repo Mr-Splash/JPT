@@ -1,0 +1,11 @@
+inteiro a;
+inteiro b;
+inteiro c;
+
+a = 2 + 3 * 4;
+b = (2 + 3) * 4;
+c = 10 - 2 * 3 + 1;
+
+escreva(a);
+escreva(b);
+escreva(c);
